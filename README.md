@@ -1,41 +1,90 @@
-# Cepheus Lifesciences — Modern Static Website
+# Cepheus Lifesciences — Production Website Package
 
-Responsive multi-page website concept built with HTML5, CSS3, vanilla JavaScript, Bootstrap 5.3.3 CDN and Font Awesome 6.7.2 CDN.
+Responsive multi-page static website for Cepheus Lifesciences Pvt. Ltd.
+Built with HTML5, CSS3, vanilla JavaScript, Bootstrap 5.3.3 CDN and Font Awesome CDN.
 
-## Pages
-- `index.html` — Home / brand story
-- `company.html` — Company, values and leadership
-- `products.html` — Product portfolio
-- `cepquil-3mg.html` — Cepquil 3 mg product detail
-- `operations.html` — Operations and quality
-- `research.html` — Research and innovation
-- `contact.html` — Contact form and map
-- `careers.html` — Career enquiries (no unverified vacancies)
-- `investor.html` — Investor information placeholder
+## Project structure
 
-## Run locally
-Open `index.html` in a browser, or run a local static server from this folder:
+```text
+cepheus-lifesciences-full/
+├── index.html
+├── company.html
+├── products.html
+├── cepquil-3mg.html
+├── cepquil-10mg.html
+├── cepquil-sr-6mg.html
+├── cepquil-sr-10mg.html
+├── operations.html
+├── research.html
+├── investor.html
+├── careers.html
+├── contact.html
+├── partials/
+│   ├── header.html
+│   └── footer.html
+├── assets/
+│   ├── config.js
+│   ├── images/products/            # Optimized WebP pack photographs
+│   ├── css/base.css
+│   ├── css/pages/                  # Page-specific styles
+│   ├── js/main.js
+│   └── js/pages/                   # Page-specific scripts
+├── robots.txt
+├── sitemap.xml
+└── README.md
+```
+
+## Product content and source boundaries
+
+The supplied product list names: Cepquil 3, Cepquil 5, Cepquil 10, Cepquil SR 6, Cepquil SR 10, Cepulse and Zolpinel 5.
+
+Pack photographs were supplied for Cepquil 3, Cepquil 10, Cepquil SR 6 and Cepquil SR 10. The supplied Word document contains product-information text for Cepquil SR 6 and Cepquil SR 10. This website uses limited pack-level details and does not reproduce unreviewed dosing or treatment claims.
+
+For Cepquil 5, Cepulse and Zolpinel 5, only the product names were supplied. Composition, dosage form, indications, pack sizes and pack images are intentionally not invented. Add approved material after company/regulatory review.
+
+Supplied pack photographs have been converted to optimized WebP for faster delivery while preserving visible artwork.
+
+## Local preview
+
+Run from this folder:
+
 ```bash
 python -m http.server 8000
 ```
-Then visit `http://localhost:8000`.
 
-## Mandatory client configuration before launch
+Open `http://localhost:8000`. Do not open HTML files directly with `file://` because shared header/footer partials are fetched with JavaScript.
+
+## Configuration before deployment
+
 Edit `assets/config.js`:
-1. Set `whatsappNumber` to the official WhatsApp number in international format, digits only (example `919876543210`). It is intentionally a placeholder because no authorised number was supplied.
-2. Confirm the employee login URL. Current link points to `https://cepheuslifesciences.com:2096/`.
-3. Confirm the official call number and address.
-4. The contact form uses a `mailto:` draft addressed to `director@cepheuslifesciences.com`. It does not send email automatically. For reliable form delivery without opening a user's email application, connect a backend/API or a verified form service and configure spam protection.
 
-## Content / compliance notes
-- Company story, vision, mission, values, product categories, operations, research themes, leadership names and corporate address were adapted from the public Cepheus Lifesciences website.
-- The Cepquil 3 mg product image and summary were taken from the supplied `Cepquil 3.docx`. Medical, regulatory and pack claims need client/regulatory review before publication.
-- Other product cards are visibly marked as demo placeholders. Remove or replace them with client-approved product data.
-- No dummy customer reviews or invented doctor endorsements are presented as real. Add testimonials only after the client supplies approved, verifiable content and consent.
-- Map embed uses the corporate office address displayed on the current website: 2B (2nd Floor), 25A Raja Basanta Roy Road, Lake Market, Kolkata – 700029. The website's current homepage had a different phone/email presentation from its Contact page; details should be verified with the client.
-- Leadership biographies are shortened from the current company website. Verify names, titles, headshots and biographies before launch.
+- `whatsappNumber`: add the official company WhatsApp number in international format, digits only. It is blank because no verified WhatsApp number was supplied. Until configured, WhatsApp enquiry actions open a pre-addressed email draft instead.
+- `contactEmail`: currently `director@cepheuslifesciences.com`, matching the previously requested recipient. The current company website also publishes `contact@cepheuslife.com`; confirm which inbox should receive public enquiries.
+- `phoneDisplay` and `phoneDial`: currently set to the phone number published on the current company website. Confirm it remains active before launch.
+- `officeAddress`: currently set to the Kolkata corporate address published on the current company website. Confirm visitor access and the map pin before launch.
+- `employeeLoginUrl`: employee portal destination.
 
-## Deployment
-Upload the complete folder contents to the hosting document root (e.g. `public_html`). Keep the `assets` folder alongside the HTML files. All libraries are loaded through CDNs, so an internet connection is needed for Bootstrap, Font Awesome and Google Fonts.
+## Important production launch requirements
 
-- Home page includes clearly labelled testimonial placeholders; replace with approved, attributable feedback before launch.
+1. **Company approval:** obtain written approval for product names, pack artwork, product descriptions, company profile, leadership information and public contact details.
+2. **Regulatory review:** product content must be checked by the company's regulatory/medical team against current approved labels and applicable Indian requirements before publication. This is a corporate information website, not a prescribing resource or online pharmacy.
+3. **Contact form:** the static contact form opens a prefilled email draft in the visitor's email application. It does not send mail automatically. For reliable website submissions, connect a backend/API or reputable form service with server-side validation, spam protection and a privacy notice.
+4. **WhatsApp:** add and test the official WhatsApp number in `assets/config.js`. Until then, enquiry actions fall back to email.
+5. **Email:** confirm whether the public recipient should be `director@cepheuslifesciences.com` or `contact@cepheuslife.com`.
+6. **Reviews:** fabricated reviews and star ratings have been removed. Publish only genuine, permissioned and attributable feedback, if desired.
+7. **Google Business Profile QR:** removed from the homepage as requested. The Kolkata location map and directions link remain.
+8. **Investor documents and vacancies:** no invented financial information, investor claims or job openings are published. Add only current, approved information.
+9. **SEO:** page titles, descriptions, canonical URLs, social metadata, `robots.txt` and `sitemap.xml` are included. After deployment, submit the sitemap in Google Search Console and verify domain ownership.
+10. **Hosting:** upload the folder contents to the domain document root over HTTPS. Preserve the relative folder structure.
+11. **Performance/testing:** test navigation, product enquiry fallbacks, email draft generation, map links, image loading and all pages on real Android and iOS devices. Enable Brotli/Gzip and cache headers for static assets where supported.
+12. **Privacy/legal:** add company-approved Privacy Policy, Terms and required regulatory notices before launch, as advised by the company's compliance team.
+
+## Design and accessibility
+
+- Cepheus navy/orange identity and responsive layouts.
+- Concentric circle hero composition on the homepage.
+- Transparent logo in navigation and high-contrast social/footer logo.
+- Separate CSS and JavaScript files for each page.
+- Mobile drawer navigation, keyboard Escape handling, skip link and reduced-motion support.
+- Responsive product cards with optimized product pack images.
+- Floating WhatsApp shortcut with email fallback if WhatsApp is not configured.

@@ -1,0 +1,1033 @@
+
+/* =========================================
+   CEPHEUS LIFESCIENCES - COMPANY PAGE
+========================================= */
+
+.page-company {
+    --company-navy: #071b49;
+    --company-navy-light: #102c64;
+    --company-orange: #ff642b;
+    --company-orange-light: #fff1e9;
+    --company-text: #526078;
+    --company-muted: #7c879b;
+    --company-border: #e8edf4;
+    --company-soft: #f5f8fc;
+    overflow-x: hidden;
+}
+
+/* Shared section spacing */
+
+.page-company .section {
+    padding: 100px 0;
+}
+
+.page-company .company-kicker {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    color: var(--company-orange);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 17px;
+}
+
+.page-company .company-section-heading {
+    max-width: 720px;
+    margin: 0 auto 48px;
+}
+
+.page-company .company-section-heading h2,
+.page-company .company-intro-content h2 {
+    color: var(--company-navy);
+    font-size: clamp(30px, 3.5vw, 44px);
+    line-height: 1.17;
+    font-weight: 800;
+    letter-spacing: -1.4px;
+    margin-bottom: 18px;
+}
+
+.page-company .company-section-heading h2 span,
+.page-company .company-intro-content h2 span {
+    color: var(--company-orange);
+}
+
+.page-company .company-section-heading > p {
+    color: var(--company-text);
+    font-size: 15px;
+    line-height: 1.8;
+    margin: 0;
+}
+
+/* =========================================
+   HERO
+========================================= */
+
+.page-company .company-hero {
+    position: relative;
+    min-height: 510px;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    background:
+        radial-gradient(circle at 85% 20%, rgba(255, 100, 43, .16), transparent 25%),
+        linear-gradient(115deg, #071b49 0%, #102c64 65%, #17366f 100%);
+    color: #fff;
+    padding: 85px 0 95px;
+}
+
+.page-company .company-hero-pattern {
+    position: absolute;
+    inset: 0;
+    opacity: .12;
+    background-image:
+        linear-gradient(rgba(255,255,255,.12) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,.12) 1px, transparent 1px);
+    background-size: 55px 55px;
+    mask-image: linear-gradient(90deg, #000, transparent 85%);
+    pointer-events: none;
+}
+
+.page-company .company-hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 1140px;
+}
+
+.page-company .company-breadcrumb {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    color: rgba(255,255,255,.65);
+    font-size: 12px;
+    margin-bottom: 38px;
+}
+
+.page-company .company-breadcrumb a {
+    color: #fff;
+    text-decoration: none;
+}
+
+.page-company .company-breadcrumb i {
+    font-size: 9px;
+    color: var(--company-orange);
+}
+
+.page-company .company-hero-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    color: #ffb18e;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2.5px;
+    margin-bottom: 20px;
+}
+
+.page-company .company-hero-label span {
+    width: 27px;
+    height: 2px;
+    background: var(--company-orange);
+}
+
+.page-company .company-hero h1 {
+    max-width: 790px;
+    color: #fff;
+    font-size: clamp(38px, 5.4vw, 66px);
+    font-weight: 800;
+    line-height: 1.08;
+    letter-spacing: -2.5px;
+    margin: 0 0 24px;
+}
+
+.page-company .company-hero h1 span {
+    color: #ff9268;
+}
+
+.page-company .company-hero-content > p {
+    max-width: 620px;
+    color: rgba(255,255,255,.78);
+    font-size: 16px;
+    line-height: 1.85;
+    margin-bottom: 30px;
+}
+
+.page-company .company-hero-btn,
+.page-company .company-cta-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 13px;
+    min-height: 50px;
+    padding: 0 23px;
+    border-radius: 8px;
+    background: var(--company-orange);
+    color: #fff;
+    font-size: 13px;
+    font-weight: 750;
+    text-decoration: none;
+    transition: .25s ease;
+}
+
+.page-company .company-hero-btn:hover,
+.page-company .company-cta-btn:hover {
+    background: #e94e19;
+    color: #fff;
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(255,100,43,.25);
+}
+
+.page-company .company-hero-decoration {
+    position: absolute;
+    right: 8%;
+    bottom: 14%;
+    display: grid;
+    grid-template-columns: repeat(2, 55px);
+    gap: 18px;
+    color: rgba(255,255,255,.13);
+    font-size: 24px;
+    transform: rotate(-12deg);
+}
+
+/* =========================================
+   COMPANY INTRO
+========================================= */
+
+.page-company .company-intro {
+    background: #fff;
+}
+
+.page-company .company-image-wrap {
+    position: relative;
+    max-width: 540px;
+    margin: 0 auto;
+    padding: 0 15px 25px 0;
+}
+
+.page-company .company-image-wrap::before {
+    content: "";
+    position: absolute;
+    width: 75%;
+    height: 75%;
+    right: 0;
+    bottom: 0;
+    background: var(--company-orange-light);
+    border-radius: 25px;
+}
+
+.page-company .company-main-image {
+    position: relative;
+    z-index: 1;
+    display: block;
+    width: 100%;
+    min-height: 350px;
+    max-height: 450px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 20px;
+    box-shadow: 0 20px 55px rgba(7,27,73,.12);
+}
+
+.page-company .company-image-caption {
+    position: absolute;
+    z-index: 2;
+    left: 25px;
+    bottom: 0;
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    max-width: calc(100% - 50px);
+    padding: 15px 19px;
+    border: 1px solid rgba(255,255,255,.7);
+    border-radius: 13px;
+    background: rgba(255,255,255,.95);
+    box-shadow: 0 12px 35px rgba(7,27,73,.12);
+}
+
+.page-company .caption-icon {
+    display: grid;
+    place-items: center;
+    flex: 0 0 42px;
+    width: 42px;
+    height: 42px;
+    border-radius: 11px;
+    background: var(--company-orange-light);
+    color: var(--company-orange);
+    font-size: 18px;
+}
+
+.page-company .company-image-caption strong,
+.page-company .company-image-caption small {
+    display: block;
+}
+
+.page-company .company-image-caption strong {
+    color: var(--company-navy);
+    font-size: 13px;
+    font-weight: 800;
+}
+
+.page-company .company-image-caption small {
+    color: var(--company-muted);
+    font-size: 10px;
+    margin-top: 3px;
+}
+
+.page-company .company-intro-content > p {
+    color: var(--company-text);
+    font-size: 15px;
+    line-height: 1.9;
+    margin-bottom: 17px;
+}
+
+.page-company .company-promise {
+    display: flex;
+    gap: 15px;
+    margin-top: 28px;
+    padding: 20px;
+    border-left: 3px solid var(--company-orange);
+    border-radius: 0 12px 12px 0;
+    background: #fff7f2;
+}
+
+.page-company .company-promise > i {
+    flex: 0 0 35px;
+    color: var(--company-orange);
+    font-size: 25px;
+}
+
+.page-company .company-promise strong {
+    display: block;
+    color: var(--company-navy);
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+.page-company .company-promise p {
+    color: var(--company-text);
+    font-size: 12px;
+    line-height: 1.7;
+    margin: 0;
+}
+
+/* =========================================
+   HEALTH PHILOSOPHY
+========================================= */
+
+.page-company .health-philosophy {
+    background: var(--company-soft);
+}
+
+.page-company .health-system-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.page-company .health-system-card {
+    position: relative;
+    min-height: 255px;
+    padding: 29px 24px;
+    border: 1px solid var(--company-border);
+    border-radius: 17px;
+    background: #fff;
+    overflow: hidden;
+    transition: transform .3s ease, box-shadow .3s ease, border-color .3s ease;
+}
+
+.page-company .health-system-card:hover {
+    transform: translateY(-7px);
+    border-color: rgba(255,100,43,.35);
+    box-shadow: 0 18px 40px rgba(7,27,73,.08);
+}
+
+.page-company .health-icon {
+    display: grid;
+    place-items: center;
+    width: 55px;
+    height: 55px;
+    border-radius: 15px;
+    background: var(--company-orange-light);
+    color: var(--company-orange);
+    font-size: 23px;
+    margin-bottom: 25px;
+}
+
+.page-company .health-number {
+    position: absolute;
+    top: 27px;
+    right: 23px;
+    color: #e9edf4;
+    font-size: 27px;
+    font-weight: 800;
+}
+
+.page-company .health-system-card h3 {
+    color: var(--company-navy);
+    font-size: 19px;
+    font-weight: 800;
+    margin-bottom: 11px;
+}
+
+.page-company .health-system-card p {
+    color: var(--company-text);
+    font-size: 12px;
+    line-height: 1.8;
+    margin: 0;
+}
+
+.page-company .health-philosophy-note {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    max-width: 850px;
+    margin: 35px auto 0;
+    padding: 19px 25px;
+    border-radius: 12px;
+    background: #fff;
+    text-align: left;
+}
+
+.page-company .health-philosophy-note > i {
+    flex: 0 0 auto;
+    color: var(--company-orange);
+    font-size: 25px;
+}
+
+.page-company .health-philosophy-note p {
+    color: var(--company-text);
+    font-size: 13px;
+    line-height: 1.7;
+    margin: 0;
+}
+
+/* =========================================
+   MISSION & VISION
+========================================= */
+
+.page-company .company-purpose {
+    background: #fff;
+}
+
+.page-company .company-purpose .company-section-heading {
+    margin-left: 0;
+}
+
+.page-company .purpose-card {
+    position: relative;
+    height: 100%;
+    min-height: 270px;
+    padding: 35px;
+    border-radius: 18px;
+    overflow: hidden;
+}
+
+.page-company .purpose-mission {
+    background: linear-gradient(135deg, #071b49, #17376f);
+    color: #fff;
+}
+
+.page-company .purpose-vision {
+    background: linear-gradient(135deg, #fff4ed, #fffaf7);
+    border: 1px solid #f6e4da;
+    color: var(--company-navy);
+}
+
+.page-company .purpose-card-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.page-company .purpose-icon {
+    display: grid;
+    place-items: center;
+    width: 52px;
+    height: 52px;
+    border-radius: 14px;
+    background: rgba(255,255,255,.13);
+    color: #ff986e;
+    font-size: 21px;
+}
+
+.page-company .purpose-vision .purpose-icon {
+    background: #ffe8dc;
+    color: var(--company-orange);
+}
+
+.page-company .purpose-card-top > span {
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.8px;
+    opacity: .75;
+}
+
+.page-company .purpose-card h3 {
+    max-width: 440px;
+    font-size: 25px;
+    line-height: 1.3;
+    font-weight: 800;
+    margin-bottom: 13px;
+}
+
+.page-company .purpose-card p {
+    max-width: 470px;
+    font-size: 14px;
+    line-height: 1.85;
+    opacity: .8;
+    margin: 0;
+}
+
+/* =========================================
+   VALUES
+========================================= */
+
+.page-company .company-values {
+    background: var(--company-soft);
+}
+
+.page-company .values-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.page-company .value-card {
+    height: 100%;
+    padding: 30px 24px;
+    border: 1px solid var(--company-border);
+    border-radius: 16px;
+    background: #fff;
+    transition: .3s ease;
+}
+
+.page-company .value-card:hover {
+    transform: translateY(-6px);
+    border-color: rgba(255,100,43,.4);
+    box-shadow: 0 16px 35px rgba(7,27,73,.07);
+}
+
+.page-company .value-icon {
+    display: grid;
+    place-items: center;
+    width: 54px;
+    height: 54px;
+    border-radius: 15px;
+    background: var(--company-orange-light);
+    color: var(--company-orange);
+    font-size: 21px;
+    margin-bottom: 23px;
+}
+
+.page-company .value-card h3 {
+    color: var(--company-navy);
+    font-size: 16px;
+    line-height: 1.4;
+    font-weight: 800;
+    margin-bottom: 11px;
+}
+
+.page-company .value-card p {
+    color: var(--company-text);
+    font-size: 12px;
+    line-height: 1.8;
+    margin: 0;
+}
+
+/* =========================================
+   CTA
+========================================= */
+
+.page-company .company-cta {
+    padding: 0 0 95px;
+    background: var(--company-soft);
+}
+
+.page-company .company-cta-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    padding: 45px 50px;
+    border-radius: 20px;
+    background:
+        radial-gradient(circle at 90% 15%, rgba(255,100,43,.2), transparent 25%),
+        linear-gradient(115deg, #071b49, #15356e);
+    color: #fff;
+}
+
+.page-company .company-cta .company-kicker {
+    margin-bottom: 12px;
+}
+
+.page-company .company-cta h2 {
+    color: #fff;
+    font-size: clamp(25px, 3vw, 36px);
+    font-weight: 800;
+    margin-bottom: 10px;
+}
+
+.page-company .company-cta p {
+    color: rgba(255,255,255,.7);
+    font-size: 13px;
+    margin: 0;
+}
+
+.page-company .company-cta-btn {
+    flex: 0 0 auto;
+}
+
+/* =========================================
+   REVEAL ANIMATION
+========================================= */
+
+.page-company .reveal {
+    opacity: 0;
+    transform: translateY(22px);
+    transition: opacity .65s ease, transform .65s ease;
+}
+
+.page-company .reveal.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 991.98px) {
+    .page-company .section {
+        padding: 75px 0;
+    }
+
+    .page-company .company-hero {
+        min-height: 450px;
+    }
+
+    .page-company .health-system-grid,
+    .page-company .values-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .page-company .company-cta {
+        padding-bottom: 75px;
+    }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 767.98px) {
+    .page-company .section {
+        padding: 60px 0;
+    }
+
+    .page-company .company-hero {
+        min-height: auto;
+        padding: 55px 0 65px;
+    }
+
+    .page-company .company-breadcrumb {
+        margin-bottom: 28px;
+        font-size: 11px;
+    }
+
+    .page-company .company-hero h1 {
+        font-size: clamp(36px, 10vw, 48px);
+        letter-spacing: -1.6px;
+        line-height: 1.12;
+    }
+
+    .page-company .company-hero-content > p {
+        font-size: 14px;
+        line-height: 1.8;
+    }
+
+    .page-company .company-hero-decoration {
+        right: 5%;
+        bottom: 7%;
+        font-size: 17px;
+        grid-template-columns: repeat(2, 35px);
+        gap: 10px;
+    }
+
+    .page-company .company-section-heading {
+        margin-bottom: 32px;
+    }
+
+    .page-company .company-section-heading h2,
+    .page-company .company-intro-content h2 {
+        font-size: 31px;
+        letter-spacing: -.8px;
+    }
+
+    .page-company .company-section-heading > p,
+    .page-company .company-intro-content > p {
+        font-size: 13px;
+    }
+
+    .page-company .company-image-wrap {
+        max-width: 100%;
+        padding-right: 10px;
+        padding-bottom: 22px;
+    }
+
+    .page-company .company-main-image {
+        min-height: 250px;
+        max-height: 330px;
+    }
+
+    .page-company .company-image-caption {
+        left: 13px;
+        max-width: calc(100% - 26px);
+        padding: 12px;
+    }
+
+    .page-company .company-promise {
+        padding: 16px;
+    }
+
+    .page-company .health-system-grid,
+    .page-company .values-grid {
+        grid-template-columns: 1fr;
+        gap: 14px;
+    }
+
+    .page-company .health-system-card {
+        min-height: auto;
+        padding: 23px;
+    }
+
+    .page-company .health-icon {
+        margin-bottom: 18px;
+    }
+
+    .page-company .health-philosophy-note {
+        align-items: flex-start;
+        padding: 17px;
+        margin-top: 22px;
+    }
+
+    .page-company .health-philosophy-note p {
+        font-size: 12px;
+    }
+
+    .page-company .purpose-card {
+        min-height: auto;
+        padding: 25px;
+    }
+
+    .page-company .purpose-card-top {
+        margin-bottom: 22px;
+    }
+
+    .page-company .purpose-card h3 {
+        font-size: 22px;
+    }
+
+    .page-company .value-card {
+        padding: 23px;
+    }
+
+    .page-company .value-icon {
+        margin-bottom: 17px;
+    }
+
+    .page-company .company-cta {
+        padding-bottom: 60px;
+    }
+
+    .page-company .company-cta-inner {
+        align-items: flex-start;
+        flex-direction: column;
+        padding: 30px 23px;
+        gap: 23px;
+    }
+
+    .page-company .company-cta h2 {
+        font-size: 27px;
+        line-height: 1.2;
+    }
+
+    .page-company .company-cta-btn {
+        width: 100%;
+    }
+}
+
+/* Small phones */
+
+@media (max-width: 380px) {
+    .page-company .company-hero h1 {
+        font-size: 34px;
+    }
+
+    .page-company .company-section-heading h2,
+    .page-company .company-intro-content h2 {
+        font-size: 28px;
+    }
+
+    .page-company .company-hero-btn {
+        width: 100%;
+    }
+}
+
+/* Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+    .page-company *,
+    .page-company *::before,
+    .page-company *::after {
+        scroll-behavior: auto !important;
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: .01ms !important;
+    }
+
+    .page-company .reveal {
+        opacity: 1;
+        transform: none;
+    }
+}
+
+
+
+/* =========================================
+   LEADERSHIP TEAM
+========================================= */
+
+.page-company .company-leadership {
+    background: #fff;
+}
+
+.page-company .leadership-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 28px;
+    max-width: 1050px;
+    margin: 0 auto;
+}
+
+.page-company .leader-card {
+    display: grid;
+    grid-template-columns: 39% 61%;
+    min-width: 0;
+    min-height: 340px;
+    overflow: hidden;
+    border: 1px solid #e8edf4;
+    border-radius: 18px;
+    background: #fff;
+    box-shadow: 0 12px 35px rgba(7, 27, 73, .055);
+    transition: transform .3s ease, box-shadow .3s ease;
+}
+
+.page-company .leader-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 20px 45px rgba(7, 27, 73, .11);
+}
+
+.page-company .leader-photo {
+    position: relative;
+    min-height: 100%;
+    overflow: hidden;
+    background: #edf1f7;
+}
+
+.page-company .leader-photo img {
+    width: 100%;
+    height: 100%;
+    min-height: 340px;
+    display: block;
+    object-fit: cover;
+    object-position: center top;
+    transition: transform .5s ease;
+}
+
+.page-company .leader-card:hover .leader-photo img {
+    transform: scale(1.045);
+}
+
+.page-company .leader-role {
+    position: absolute;
+    left: 12px;
+    right: 12px;
+    bottom: 14px;
+    padding: 9px 7px;
+    border-radius: 6px;
+    background: rgba(7, 27, 73, .88);
+    color: #fff;
+    text-align: center;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.page-company .leader-content {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 25px 21px;
+}
+
+.page-company .leader-eyebrow {
+    color: #ff642b;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    margin-bottom: 12px;
+}
+
+.page-company .leader-content h3 {
+    color: #071b49;
+    font-size: 22px;
+    font-weight: 800;
+    line-height: 1.25;
+    margin-bottom: 5px;
+}
+
+.page-company .leader-designation {
+    color: #7c879b;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.page-company .leader-quote {
+    position: relative;
+    margin-top: 23px;
+}
+
+.page-company .leader-quote > i {
+    color: #ff9268;
+    font-size: 23px;
+    margin-bottom: 9px;
+}
+
+.page-company .leader-quote p {
+    color: #526078;
+    font-size: 12px;
+    line-height: 1.85;
+    margin: 0;
+}
+
+.page-company .leader-signature {
+    margin-top: auto;
+    padding-top: 20px;
+}
+
+.page-company .leader-signature span,
+.page-company .leader-signature small {
+    display: block;
+}
+
+.page-company .leader-signature span {
+    color: #071b49;
+    font-size: 13px;
+    font-weight: 800;
+}
+
+.page-company .leader-signature small {
+    color: #8a94a6;
+    font-size: 10px;
+    margin-top: 3px;
+}
+
+/* Tablet */
+
+@media (max-width: 991.98px) {
+    .page-company .leadership-grid {
+        gap: 18px;
+    }
+
+    .page-company .leader-card {
+        grid-template-columns: 1fr;
+    }
+
+    .page-company .leader-photo img {
+        height: 300px;
+        min-height: 300px;
+        object-position: center 25%;
+    }
+
+    .page-company .leader-content {
+        min-height: 280px;
+        padding: 23px;
+    }
+}
+
+/* Mobile */
+
+@media (max-width: 767.98px) {
+    .page-company .leadership-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .page-company .leader-card {
+        grid-template-columns: 115px minmax(0, 1fr);
+        min-height: 260px;
+        border-radius: 14px;
+    }
+
+    .page-company .leader-photo img {
+        height: 100%;
+        min-height: 260px;
+        object-position: center top;
+    }
+
+    .page-company .leader-role {
+        left: 5px;
+        right: 5px;
+        bottom: 8px;
+        padding: 7px 3px;
+        font-size: 7px;
+        letter-spacing: .5px;
+    }
+
+    .page-company .leader-content {
+        min-height: 260px;
+        padding: 17px 13px;
+    }
+
+    .page-company .leader-content h3 {
+        font-size: 17px;
+    }
+
+    .page-company .leader-quote {
+        margin-top: 15px;
+    }
+
+    .page-company .leader-quote p {
+        font-size: 11px;
+        line-height: 1.7;
+    }
+
+    .page-company .leader-quote > i {
+        font-size: 18px;
+        margin-bottom: 5px;
+    }
+
+    .page-company .leader-signature {
+        padding-top: 13px;
+    }
+}
+
+/* Very small phones */
+
+@media (max-width: 360px) {
+    .page-company .leader-card {
+        grid-template-columns: 95px minmax(0, 1fr);
+    }
+
+    .page-company .leader-content {
+        padding: 14px 10px;
+    }
+
+    .page-company .leader-content h3 {
+        font-size: 15px;
+    }
+}

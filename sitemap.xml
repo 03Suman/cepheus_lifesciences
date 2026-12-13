@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://cepheuslifesciences.com/</loc></url>
+  <url><loc>https://cepheuslifesciences.com/company.html</loc></url>
+  <url><loc>https://cepheuslifesciences.com/products.html</loc></url>
+  <url><loc>https://cepheuslifesciences.com/cepquil-3mg.html</loc></url>
+  <url><loc>https://cepheuslifesciences.com/cepquil-10mg.html</loc></url>
+  <url><loc>https://cepheuslifesciences.com/cepquil-sr-6mg.html</loc></url>
+  <url><loc>https://cepheuslifesciences.com/cepquil-sr-10mg.html</loc></url>
+  <url><loc>https://cepheuslifesciences.com/operations.html</loc></url>
+  <url><loc>https://cepheuslifesciences.com/research.html</loc></url>
+  <url><loc>https://cepheuslifesciences.com/investor.html</loc></url>
+  <url><loc>https://cepheuslifesciences.com/careers.html</loc></url>
+  <url><loc>https://cepheuslifesciences.com/contact.html</loc></url>
+</urlset>
+
+
+
+
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+    <url>
+        <loc>https://cepheuslifesciences.com/</loc>
+        <changefreq>weekly</changefreq>
+        <priority>1.0</priority>
+    </url>
+
+    <url>
+        <loc>https://cepheuslifesciences.com/company.html</loc>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+
+    <url>
+        <loc>https://cepheuslifesciences.com/products.html</loc>
+        <changefreq>weekly</changefreq>
+        <priority>0.9</priority>
+    </url>
+
+    <url>
+        <loc>https://cepheuslifesciences.com/cepquil-3mg.html</loc>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+
+    <url>
+        <loc>https://cepheuslifesciences.com/cepquil-sr-10mg.html</loc>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+
+    <url>
+        <loc>https://cepheuslifesciences.com/operations.html</loc>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+
+    <url>
+        <loc>https://cepheuslifesciences.com/research.html</loc>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+
+    <url>
+        <loc>https://cepheuslifesciences.com/investor.html</loc>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+
+    <url>
+        <loc>https://cepheuslifesciences.com/careers.html</loc>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+
+    <url>
+        <loc>https://cepheuslifesciences.com/contact.html</loc>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+
+</urlset>

@@ -1,0 +1,972 @@
+
+/* ==========================================
+   CEPHEUS LIFESCIENCES - RESEARCH PAGE
+========================================== */
+
+.page-research {
+    --research-navy: #071b49;
+    --research-blue: #12366d;
+    --research-orange: #ff642b;
+    --research-ink: #18243a;
+    --research-muted: #68758b;
+    --research-light: #f4f8fc;
+    --research-border: #e7edf5;
+}
+
+
+/* ==========================================
+   COMMON
+========================================== */
+
+.page-research .section-padding {
+    padding: 100px 0;
+}
+
+.page-research .research-kicker {
+    display: inline-block;
+    color: var(--research-orange);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 17px;
+}
+
+.page-research .research-kicker::before {
+    content: "";
+    display: inline-block;
+    width: 25px;
+    height: 2px;
+    margin-right: 9px;
+    vertical-align: middle;
+    background: var(--research-orange);
+}
+
+
+/* ==========================================
+   HERO
+========================================== */
+
+.page-research .research-hero {
+    position: relative;
+    overflow: hidden;
+    padding: 95px 0 110px;
+    color: #fff;
+    background:
+        radial-gradient(
+            circle at 90% 15%,
+            rgba(255, 100, 43, .15),
+            transparent 25%
+        ),
+        linear-gradient(
+            115deg,
+            #071b49,
+            #102d63 65%,
+            #303b69
+        );
+}
+
+.page-research .research-hero-content {
+    position: relative;
+    z-index: 3;
+    max-width: 750px;
+}
+
+.page-research .research-breadcrumb {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 55px;
+    color: rgba(255, 255, 255, .7);
+    font-size: 13px;
+}
+
+.page-research .research-breadcrumb a {
+    color: #fff;
+    text-decoration: none;
+    transition: .3s ease;
+}
+
+.page-research .research-breadcrumb a:hover {
+    color: var(--research-orange);
+}
+
+.page-research .research-breadcrumb i {
+    color: var(--research-orange);
+    font-size: 9px;
+}
+
+.page-research .research-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    color: #ff9874;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2.5px;
+    margin-bottom: 20px;
+}
+
+.page-research .research-eyebrow span {
+    width: 28px;
+    height: 2px;
+    background: var(--research-orange);
+}
+
+.page-research .research-hero h1 {
+    color: #fff;
+    font-size: clamp(45px, 6vw, 76px);
+    font-weight: 800;
+    line-height: 1.08;
+    letter-spacing: -2px;
+    margin-bottom: 22px;
+}
+
+.page-research .research-hero h1 span {
+    color: #ff9268;
+}
+
+.page-research .research-hero-content > p {
+    max-width: 590px;
+    color: rgba(255, 255, 255, .78);
+    font-size: 17px;
+    line-height: 1.85;
+    margin-bottom: 30px;
+}
+
+.page-research .research-hero-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 15px;
+    padding: 15px 22px;
+    background: var(--research-orange);
+    color: #fff;
+    text-decoration: none;
+    border-radius: 9px;
+    font-weight: 700;
+    transition: .3s ease;
+}
+
+.page-research .research-hero-btn:hover {
+    background: #ed501c;
+    color: #fff;
+    transform: translateY(-3px);
+}
+
+.page-research .research-hero-decoration {
+    position: absolute;
+    right: -140px;
+    bottom: -290px;
+    width: 600px;
+    height: 600px;
+    border: 1px solid rgba(255,255,255,.1);
+    border-radius: 50%;
+}
+
+.page-research .research-hero-decoration::before {
+    content: "";
+    position: absolute;
+    inset: 55px;
+    border: 1px solid rgba(255,255,255,.08);
+    border-radius: 50%;
+}
+
+.page-research .research-hero-orb {
+    position: absolute;
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.page-research .research-orb-one {
+    width: 100px;
+    height: 100px;
+    top: 80px;
+    right: 18%;
+    background: rgba(255, 255, 255, .035);
+}
+
+.page-research .research-orb-two {
+    width: 45px;
+    height: 45px;
+    bottom: 75px;
+    right: 35%;
+    background: rgba(255, 100, 43, .12);
+}
+
+
+/* ==========================================
+   PHILOSOPHY
+========================================== */
+
+.page-research .research-philosophy {
+    background: #fff;
+}
+
+.page-research .research-philosophy-content {
+    max-width: 560px;
+}
+
+.page-research .research-philosophy-content h2 {
+    color: var(--research-navy);
+    font-size: clamp(32px, 4vw, 46px);
+    font-weight: 800;
+    line-height: 1.2;
+    letter-spacing: -1px;
+    margin-bottom: 23px;
+}
+
+.page-research .research-philosophy-content h2 span {
+    color: var(--research-orange);
+}
+
+.page-research .research-philosophy-content > p {
+    color: var(--research-muted);
+    font-size: 15px;
+    line-height: 1.9;
+    margin-bottom: 16px;
+}
+
+.page-research .research-philosophy-content .research-intro {
+    color: var(--research-ink);
+    font-size: 17px;
+    font-weight: 600;
+}
+
+
+/* Philosophy points */
+
+.page-research .research-philosophy-points {
+    display: flex;
+    flex-direction: column;
+    gap: 21px;
+    margin-top: 30px;
+}
+
+.page-research .research-point {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+}
+
+.page-research .research-point-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 46px;
+    height: 46px;
+    border-radius: 13px;
+    color: var(--research-orange);
+    background: #fff0e9;
+    font-size: 18px;
+}
+
+.page-research .research-point h3 {
+    color: var(--research-navy);
+    font-size: 16px;
+    font-weight: 750;
+    margin: 1px 0 5px;
+}
+
+.page-research .research-point p {
+    color: var(--research-muted);
+    font-size: 13px;
+    line-height: 1.7;
+    margin: 0;
+}
+
+
+/* ==========================================
+   PHILOSOPHY IMAGE
+========================================== */
+
+.page-research .research-image-wrapper {
+    position: relative;
+    width: 100%;
+    height: 500px;
+    overflow: hidden;
+    border-radius: 23px;
+    background: #e7edf5;
+    box-shadow: 0 20px 50px rgba(7, 27, 73, .13);
+}
+
+.page-research .research-main-image {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    transition: transform .8s ease;
+}
+
+.page-research .research-image-wrapper:hover .research-main-image {
+    transform: scale(1.05);
+}
+
+.page-research .research-image-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        to top,
+        rgba(7, 27, 73, .83),
+        transparent 48%
+    );
+    pointer-events: none;
+}
+
+.page-research .research-image-caption {
+    position: absolute;
+    left: 25px;
+    right: 25px;
+    bottom: 25px;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    color: #fff;
+}
+
+.page-research .research-caption-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    flex-shrink: 0;
+    border-radius: 13px;
+    background: var(--research-orange);
+    font-size: 19px;
+}
+
+.page-research .research-image-caption strong {
+    display: block;
+    font-size: 16px;
+    margin-bottom: 4px;
+}
+
+.page-research .research-image-caption p {
+    color: rgba(255,255,255,.8);
+    font-size: 12px;
+    margin: 0;
+}
+
+.page-research .research-image-credit {
+    color: var(--research-muted);
+    font-size: 11px;
+    margin: 10px 3px 0;
+}
+
+
+/* ==========================================
+   RESEARCH FOCUS
+========================================== */
+
+.page-research .research-focus {
+    background: var(--research-light);
+}
+
+.page-research .research-section-heading {
+    max-width: 720px;
+    margin: 0 auto 48px;
+    text-align: center;
+}
+
+.page-research .research-section-heading h2 {
+    color: var(--research-navy);
+    font-size: clamp(32px, 4vw, 46px);
+    font-weight: 800;
+    line-height: 1.2;
+    letter-spacing: -1px;
+    margin-bottom: 18px;
+}
+
+.page-research .research-section-heading h2 span {
+    color: var(--research-orange);
+}
+
+.page-research .research-section-heading > p {
+    color: var(--research-muted);
+    font-size: 15px;
+    line-height: 1.85;
+    margin: 0;
+}
+
+
+/* Focus cards */
+
+.page-research .research-focus-card {
+    position: relative;
+    height: 100%;
+    min-height: 310px;
+    padding: 30px 25px;
+    overflow: hidden;
+    border: 1px solid var(--research-border);
+    border-radius: 18px;
+    background: #fff;
+    transition:
+        transform .35s ease,
+        box-shadow .35s ease,
+        border-color .35s ease;
+}
+
+.page-research .research-focus-card:hover {
+    transform: translateY(-8px);
+    border-color: rgba(255,100,43,.4);
+    box-shadow: 0 18px 45px rgba(7,27,73,.09);
+}
+
+.page-research .research-focus-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 60px;
+    height: 60px;
+    border-radius: 16px;
+    background: linear-gradient(140deg, #fff0e8, #edf3ff);
+    color: var(--research-orange);
+    font-size: 23px;
+    margin-bottom: 28px;
+    transition: .3s ease;
+}
+
+.page-research .research-focus-card:hover .research-focus-icon {
+    color: #fff;
+    background: var(--research-orange);
+}
+
+.page-research .research-focus-number {
+    position: absolute;
+    top: 31px;
+    right: 24px;
+    color: #e9edf4;
+    font-size: 30px;
+    font-weight: 800;
+}
+
+.page-research .research-focus-card h3 {
+    color: var(--research-navy);
+    font-size: 18px;
+    line-height: 1.4;
+    font-weight: 750;
+    margin-bottom: 13px;
+}
+
+.page-research .research-focus-card p {
+    color: var(--research-muted);
+    font-size: 14px;
+    line-height: 1.85;
+    margin-bottom: 25px;
+}
+
+.page-research .research-card-line {
+    width: 38px;
+    height: 3px;
+    border-radius: 10px;
+    background: var(--research-orange);
+    transition: width .35s ease;
+}
+
+.page-research .research-focus-card:hover .research-card-line {
+    width: 85px;
+}
+
+
+/* ==========================================
+   INNOVATION LABS
+========================================== */
+
+.page-research .research-innovation {
+    background: #fff;
+}
+
+.page-research .research-innovation-content {
+    max-width: 560px;
+}
+
+.page-research .research-innovation-content h2 {
+    color: var(--research-navy);
+    font-size: clamp(32px, 4vw, 46px);
+    line-height: 1.2;
+    font-weight: 800;
+    letter-spacing: -1px;
+    margin-bottom: 22px;
+}
+
+.page-research .research-innovation-content h2 span {
+    color: var(--research-orange);
+}
+
+.page-research .research-innovation-content > p {
+    color: var(--research-muted);
+    font-size: 15px;
+    line-height: 1.9;
+    margin-bottom: 28px;
+}
+
+
+/* Capability list */
+
+.page-research .innovation-capability-list {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+.page-research .innovation-capability {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+}
+
+.page-research .innovation-capability > span {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 47px;
+    height: 47px;
+    flex-shrink: 0;
+    border-radius: 13px;
+    background: #fff0e9;
+    color: var(--research-orange);
+    font-size: 19px;
+}
+
+.page-research .innovation-capability h3 {
+    color: var(--research-navy);
+    font-size: 16px;
+    font-weight: 750;
+    margin: 2px 0 6px;
+}
+
+.page-research .innovation-capability p {
+    color: var(--research-muted);
+    font-size: 13px;
+    line-height: 1.7;
+    margin: 0;
+}
+
+
+/* Innovation visual */
+
+.page-research .innovation-visual {
+    position: relative;
+    min-height: 450px;
+    overflow: hidden;
+    border-radius: 23px;
+    background:
+        radial-gradient(
+            circle at center,
+            rgba(255,100,43,.13),
+            transparent 36%
+        ),
+        linear-gradient(145deg, #071b49, #12366d);
+}
+
+.page-research .innovation-visual-bg {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 450px;
+}
+
+.page-research .innovation-center-icon {
+    position: relative;
+    z-index: 3;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 125px;
+    height: 125px;
+    border: 1px solid rgba(255,255,255,.25);
+    border-radius: 50%;
+    background: var(--research-orange);
+    color: #fff;
+    font-size: 48px;
+    box-shadow: 0 0 65px rgba(255,100,43,.3);
+}
+
+.page-research .innovation-orbit {
+    position: absolute;
+    border: 1px solid rgba(255,255,255,.17);
+    border-radius: 50%;
+}
+
+.page-research .orbit-one {
+    width: 245px;
+    height: 245px;
+}
+
+.page-research .orbit-two {
+    width: 355px;
+    height: 355px;
+    border-style: dashed;
+}
+
+.page-research .innovation-visual-icon {
+    position: absolute;
+    z-index: 4;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 62px;
+    height: 62px;
+    border: 1px solid rgba(255,255,255,.15);
+    border-radius: 17px;
+    background: #fff;
+    color: var(--research-orange);
+    font-size: 24px;
+    box-shadow: 0 10px 30px rgba(0,0,0,.15);
+}
+
+.page-research .innovation-icon-one {
+    top: 65px;
+    left: 23%;
+}
+
+.page-research .innovation-icon-two {
+    top: 50%;
+    right: 12%;
+}
+
+.page-research .innovation-icon-three {
+    bottom: 65px;
+    left: 24%;
+}
+
+.page-research .innovation-visual-label {
+    position: absolute;
+    bottom: 25px;
+    left: 0;
+    right: 0;
+    text-align: center;
+    color: rgba(255,255,255,.8);
+    font-size: 11px;
+    font-weight: 750;
+    letter-spacing: 2px;
+}
+
+.page-research .innovation-status-dot {
+    display: inline-block;
+    width: 7px;
+    height: 7px;
+    margin-right: 7px;
+    border-radius: 50%;
+    background: #ff9268;
+}
+
+
+/* ==========================================
+   CTA
+========================================== */
+
+.page-research .research-cta-section {
+    padding: 65px 0;
+    background: var(--research-light);
+}
+
+.page-research .research-cta {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 35px;
+    padding: 50px 55px;
+    border-radius: 23px;
+    background:
+        radial-gradient(
+            circle at 95% 5%,
+            rgba(255,127,75,.2),
+            transparent 25%
+        ),
+        linear-gradient(110deg, #071b49, #102d63 65%, #303b69);
+    box-shadow: 0 20px 45px rgba(7,27,73,.1);
+}
+
+.page-research .research-cta-content h2 {
+    color: #fff;
+    font-size: clamp(28px, 3.5vw, 40px);
+    line-height: 1.25;
+    font-weight: 800;
+    margin-bottom: 12px;
+}
+
+.page-research .research-cta-content h2 span {
+    color: #ff9268;
+}
+
+.page-research .research-cta-content p {
+    color: rgba(255,255,255,.78);
+    font-size: 14px;
+    line-height: 1.8;
+    margin: 0;
+}
+
+.page-research .research-cta-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+    flex-shrink: 0;
+    padding: 16px 24px;
+    border-radius: 9px;
+    background: var(--research-orange);
+    color: #fff;
+    font-weight: 700;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: .3s ease;
+}
+
+.page-research .research-cta-btn:hover {
+    background: #ed501c;
+    color: #fff;
+    transform: translateY(-3px);
+}
+
+
+/* ==========================================
+   REVEAL ANIMATION
+========================================== */
+
+.page-research .reveal {
+    opacity: 0;
+    transform: translateY(25px);
+    transition:
+        opacity .7s ease,
+        transform .7s ease;
+}
+
+.page-research .reveal.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+/* ==========================================
+   TABLET
+========================================== */
+
+@media (max-width: 991.98px) {
+
+    .page-research .section-padding {
+        padding: 75px 0;
+    }
+
+    .page-research .research-hero {
+        padding: 80px 0 90px;
+    }
+
+    .page-research .research-image-wrapper {
+        height: 430px;
+    }
+
+    .page-research .research-philosophy-content {
+        max-width: 100%;
+    }
+
+    .page-research .research-focus-card {
+        min-height: 285px;
+    }
+
+    .page-research .innovation-visual,
+    .page-research .innovation-visual-bg {
+        min-height: 400px;
+    }
+
+}
+
+
+/* ==========================================
+   MOBILE
+========================================== */
+
+@media (max-width: 767.98px) {
+
+    .page-research .section-padding {
+        padding: 58px 0;
+    }
+
+    .page-research .research-hero {
+        padding: 60px 0 70px;
+    }
+
+    .page-research .research-breadcrumb {
+        margin-bottom: 38px;
+        font-size: 12px;
+    }
+
+    .page-research .research-hero h1 {
+        font-size: clamp(42px, 10vw, 55px);
+        letter-spacing: -1.3px;
+    }
+
+    .page-research .research-hero-content > p {
+        font-size: 15px;
+        line-height: 1.8;
+    }
+
+    .page-research .research-philosophy-content h2,
+    .page-research .research-innovation-content h2 {
+        font-size: 34px;
+    }
+
+    .page-research .research-philosophy-content > p {
+        font-size: 14px;
+    }
+
+    .page-research .research-image-wrapper {
+        height: 350px;
+        border-radius: 17px;
+    }
+
+    .page-research .research-image-caption {
+        left: 17px;
+        right: 17px;
+        bottom: 19px;
+    }
+
+    .page-research .research-image-caption strong {
+        font-size: 14px;
+    }
+
+    .page-research .research-image-caption p {
+        font-size: 11px;
+    }
+
+    .page-research .research-section-heading {
+        text-align: left;
+        margin-bottom: 32px;
+    }
+
+    .page-research .research-section-heading h2 {
+        font-size: 34px;
+    }
+
+    .page-research .research-section-heading > p {
+        font-size: 14px;
+    }
+
+    .page-research .research-focus-card {
+        min-height: auto;
+        padding: 26px 23px;
+    }
+
+    .page-research .research-focus-icon {
+        width: 55px;
+        height: 55px;
+        font-size: 21px;
+        margin-bottom: 23px;
+    }
+
+    .page-research .innovation-visual,
+    .page-research .innovation-visual-bg {
+        min-height: 340px;
+    }
+
+    .page-research .innovation-center-icon {
+        width: 95px;
+        height: 95px;
+        font-size: 36px;
+    }
+
+    .page-research .orbit-one {
+        width: 190px;
+        height: 190px;
+    }
+
+    .page-research .orbit-two {
+        width: 275px;
+        height: 275px;
+    }
+
+    .page-research .innovation-visual-icon {
+        width: 49px;
+        height: 49px;
+        font-size: 19px;
+    }
+
+    .page-research .innovation-icon-one {
+        top: 45px;
+        left: 17%;
+    }
+
+    .page-research .innovation-icon-two {
+        right: 8%;
+    }
+
+    .page-research .innovation-icon-three {
+        bottom: 50px;
+        left: 18%;
+    }
+
+    .page-research .innovation-visual-label {
+        font-size: 9px;
+        letter-spacing: 1.3px;
+        bottom: 16px;
+    }
+
+    .page-research .research-cta-section {
+        padding: 35px 0 45px;
+    }
+
+    .page-research .research-cta {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 33px 24px;
+        gap: 24px;
+        border-radius: 18px;
+    }
+
+    .page-research .research-cta-content h2 {
+        font-size: 30px;
+    }
+
+    .page-research .research-cta-btn {
+        width: 100%;
+    }
+
+}
+
+
+/* ==========================================
+   SMALL MOBILE
+========================================== */
+
+@media (max-width: 400px) {
+
+    .page-research .research-hero h1 {
+        font-size: 39px;
+    }
+
+    .page-research .research-image-wrapper {
+        height: 300px;
+    }
+
+    .page-research .research-focus-card {
+        padding: 23px 20px;
+    }
+
+    .page-research .research-cta {
+        padding: 28px 20px;
+    }
+
+}
+
+
+/* ==========================================
+   ACCESSIBILITY
+========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .page-research *,
+    .page-research *::before,
+    .page-research *::after {
+        animation-duration: .01ms !important;
+        transition-duration: .01ms !important;
+    }
+
+    .page-research .reveal {
+        opacity: 1;
+        transform: none;
+    }
+
+}

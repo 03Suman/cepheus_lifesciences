@@ -1,0 +1,840 @@
+
+/* ==========================================
+   CEPHEUS LIFESCIENCES - INVESTOR PAGE
+========================================== */
+
+.page-investor {
+    --investor-navy: #071b49;
+    --investor-blue: #12366d;
+    --investor-orange: #ff642b;
+    --investor-ink: #18243a;
+    --investor-muted: #68758b;
+    --investor-light: #f4f8fc;
+    --investor-border: #e7edf5;
+}
+
+
+/* ==========================================
+   COMMON
+========================================== */
+
+.page-investor .section-padding {
+    padding: 100px 0;
+}
+
+.page-investor .investor-kicker {
+    display: inline-block;
+    color: var(--investor-orange);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 17px;
+}
+
+.page-investor .investor-kicker::before {
+    content: "";
+    display: inline-block;
+    width: 25px;
+    height: 2px;
+    margin-right: 9px;
+    vertical-align: middle;
+    background: var(--investor-orange);
+}
+
+
+/* ==========================================
+   HERO
+========================================== */
+
+.page-investor .investor-hero {
+    position: relative;
+    overflow: hidden;
+    padding: 95px 0 110px;
+    background:
+        radial-gradient(
+            circle at 90% 15%,
+            rgba(255,100,43,.15),
+            transparent 25%
+        ),
+        linear-gradient(
+            115deg,
+            #071b49,
+            #102d63 65%,
+            #303b69
+        );
+    color: #fff;
+}
+
+.page-investor .investor-hero-content {
+    position: relative;
+    z-index: 3;
+    max-width: 750px;
+}
+
+.page-investor .investor-breadcrumb {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 55px;
+    color: rgba(255,255,255,.7);
+    font-size: 13px;
+}
+
+.page-investor .investor-breadcrumb a {
+    color: #fff;
+    text-decoration: none;
+    transition: .3s ease;
+}
+
+.page-investor .investor-breadcrumb a:hover {
+    color: var(--investor-orange);
+}
+
+.page-investor .investor-breadcrumb i {
+    color: var(--investor-orange);
+    font-size: 9px;
+}
+
+.page-investor .investor-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    color: #ff9874;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2.5px;
+    margin-bottom: 20px;
+}
+
+.page-investor .investor-eyebrow span {
+    width: 28px;
+    height: 2px;
+    background: var(--investor-orange);
+}
+
+.page-investor .investor-hero h1 {
+    color: #fff;
+    font-size: clamp(45px, 6vw, 76px);
+    line-height: 1.08;
+    font-weight: 800;
+    letter-spacing: -2px;
+    margin-bottom: 22px;
+}
+
+.page-investor .investor-hero h1 span {
+    color: #ff9268;
+}
+
+.page-investor .investor-hero-content > p {
+    max-width: 600px;
+    color: rgba(255,255,255,.78);
+    font-size: 17px;
+    line-height: 1.85;
+    margin-bottom: 30px;
+}
+
+.page-investor .investor-hero-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 15px;
+    padding: 15px 22px;
+    border-radius: 9px;
+    background: var(--investor-orange);
+    color: #fff;
+    text-decoration: none;
+    font-weight: 700;
+    transition: .3s ease;
+}
+
+.page-investor .investor-hero-btn:hover {
+    background: #ed501c;
+    color: #fff;
+    transform: translateY(-3px);
+}
+
+.page-investor .investor-hero-decoration {
+    position: absolute;
+    right: -140px;
+    bottom: -290px;
+    width: 600px;
+    height: 600px;
+    border: 1px solid rgba(255,255,255,.1);
+    border-radius: 50%;
+}
+
+.page-investor .investor-hero-decoration::before {
+    content: "";
+    position: absolute;
+    inset: 55px;
+    border: 1px solid rgba(255,255,255,.08);
+    border-radius: 50%;
+}
+
+.page-investor .investor-hero-orb {
+    position: absolute;
+    top: 85px;
+    right: 20%;
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    background: rgba(255,255,255,.035);
+}
+
+
+/* ==========================================
+   INTRODUCTION
+========================================== */
+
+.page-investor .investor-intro {
+    background: #fff;
+}
+
+.page-investor .investor-intro-content {
+    max-width: 550px;
+}
+
+.page-investor .investor-intro-content h2 {
+    color: var(--investor-navy);
+    font-size: clamp(32px,4vw,46px);
+    line-height: 1.2;
+    font-weight: 800;
+    letter-spacing: -1px;
+    margin-bottom: 22px;
+}
+
+.page-investor .investor-intro-content h2 span {
+    color: var(--investor-orange);
+}
+
+.page-investor .investor-intro-content > p {
+    color: var(--investor-muted);
+    font-size: 15px;
+    line-height: 1.9;
+    margin-bottom: 16px;
+}
+
+.page-investor .investor-intro-content .investor-intro-lead {
+    color: var(--investor-ink);
+    font-size: 17px;
+    font-weight: 600;
+}
+
+.page-investor .investor-text-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 15px;
+    color: var(--investor-navy);
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 750;
+    transition: .3s ease;
+}
+
+.page-investor .investor-text-link i {
+    color: var(--investor-orange);
+}
+
+.page-investor .investor-text-link:hover {
+    color: var(--investor-orange);
+    gap: 17px;
+}
+
+
+/* Intro visual */
+
+.page-investor .investor-intro-visual {
+    position: relative;
+    min-height: 420px;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 23px;
+    background:
+        radial-gradient(
+            circle at 50% 45%,
+            rgba(255,100,43,.16),
+            transparent 40%
+        ),
+        linear-gradient(140deg,#071b49,#183d72);
+}
+
+.page-investor .investor-visual-main {
+    position: relative;
+    z-index: 2;
+    padding: 40px;
+    text-align: center;
+}
+
+.page-investor .investor-visual-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 85px;
+    height: 85px;
+    margin: 0 auto 25px;
+    border-radius: 23px;
+    background: var(--investor-orange);
+    color: #fff;
+    font-size: 34px;
+    box-shadow: 0 12px 35px rgba(255,100,43,.25);
+}
+
+.page-investor .investor-visual-main > span {
+    color: #ff9874;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.page-investor .investor-visual-main h3 {
+    color: #fff;
+    font-size: clamp(26px,3vw,36px);
+    font-weight: 800;
+    line-height: 1.35;
+    margin-top: 16px;
+}
+
+.page-investor .investor-visual-decoration {
+    position: absolute;
+    border: 1px solid rgba(255,255,255,.12);
+    border-radius: 50%;
+}
+
+.page-investor .investor-visual-decoration-one {
+    width: 320px;
+    height: 320px;
+}
+
+.page-investor .investor-visual-decoration-two {
+    width: 440px;
+    height: 440px;
+}
+
+
+/* ==========================================
+   GOVERNANCE
+========================================== */
+
+.page-investor .investor-governance {
+    background: var(--investor-light);
+}
+
+.page-investor .investor-section-heading {
+    max-width: 720px;
+    margin: 0 auto 48px;
+    text-align: center;
+}
+
+.page-investor .investor-section-heading h2 {
+    color: var(--investor-navy);
+    font-size: clamp(32px,4vw,46px);
+    line-height: 1.2;
+    font-weight: 800;
+    letter-spacing: -1px;
+    margin-bottom: 18px;
+}
+
+.page-investor .investor-section-heading h2 span {
+    color: var(--investor-orange);
+}
+
+.page-investor .investor-section-heading > p {
+    color: var(--investor-muted);
+    font-size: 15px;
+    line-height: 1.85;
+    margin: 0;
+}
+
+
+/* Governance cards */
+
+.page-investor .investor-card {
+    position: relative;
+    height: 100%;
+    min-height: 310px;
+    overflow: hidden;
+    padding: 30px 25px;
+    border: 1px solid var(--investor-border);
+    border-radius: 18px;
+    background: #fff;
+    transition:
+        transform .35s ease,
+        box-shadow .35s ease,
+        border-color .35s ease;
+}
+
+.page-investor .investor-card:hover {
+    transform: translateY(-8px);
+    border-color: rgba(255,100,43,.4);
+    box-shadow: 0 18px 45px rgba(7,27,73,.09);
+}
+
+.page-investor .investor-card-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 60px;
+    height: 60px;
+    border-radius: 16px;
+    background: linear-gradient(140deg,#fff0e8,#edf3ff);
+    color: var(--investor-orange);
+    font-size: 23px;
+    margin-bottom: 28px;
+    transition: .3s ease;
+}
+
+.page-investor .investor-card:hover .investor-card-icon {
+    background: var(--investor-orange);
+    color: #fff;
+}
+
+.page-investor .investor-card-number {
+    position: absolute;
+    top: 31px;
+    right: 24px;
+    color: #e9edf4;
+    font-size: 30px;
+    font-weight: 800;
+}
+
+.page-investor .investor-card h3 {
+    color: var(--investor-navy);
+    font-size: 18px;
+    line-height: 1.4;
+    font-weight: 750;
+    margin-bottom: 13px;
+}
+
+.page-investor .investor-card p {
+    color: var(--investor-muted);
+    font-size: 14px;
+    line-height: 1.85;
+    margin-bottom: 25px;
+}
+
+.page-investor .investor-card-line {
+    width: 38px;
+    height: 3px;
+    border-radius: 10px;
+    background: var(--investor-orange);
+    transition: width .35s ease;
+}
+
+.page-investor .investor-card:hover .investor-card-line {
+    width: 85px;
+}
+
+
+/* ==========================================
+   DOCUMENT NOTICE
+========================================== */
+
+.page-investor .investor-document-notice {
+    display: flex;
+    align-items: flex-start;
+    gap: 17px;
+    margin-top: 35px;
+    padding: 25px;
+    border: 1px solid #ffe1d1;
+    border-radius: 16px;
+    background: #fff8f4;
+}
+
+.page-investor .investor-notice-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    flex-shrink: 0;
+    border-radius: 12px;
+    background: #ffeadf;
+    color: var(--investor-orange);
+    font-size: 19px;
+}
+
+.page-investor .investor-document-notice h3 {
+    color: var(--investor-navy);
+    font-size: 16px;
+    font-weight: 750;
+    margin: 1px 0 7px;
+}
+
+.page-investor .investor-document-notice p {
+    color: var(--investor-muted);
+    font-size: 14px;
+    line-height: 1.8;
+    margin: 0;
+}
+
+
+/* ==========================================
+   INVESTOR INFORMATION
+========================================== */
+
+.page-investor .investor-information {
+    background: #fff;
+}
+
+.page-investor .investor-information-grid {
+    margin-top: 5px;
+}
+
+.page-investor .investor-info-card {
+    position: relative;
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    height: 100%;
+    min-height: 225px;
+    padding: 32px 28px;
+    overflow: hidden;
+    border: 1px solid var(--investor-border);
+    border-radius: 19px;
+    background: #fff;
+    transition: .35s ease;
+}
+
+.page-investor .investor-info-card:hover {
+    transform: translateY(-6px);
+    border-color: rgba(255,100,43,.4);
+    box-shadow: 0 16px 40px rgba(7,27,73,.08);
+}
+
+.page-investor .investor-info-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 58px;
+    height: 58px;
+    flex-shrink: 0;
+    border-radius: 15px;
+    background: #fff0e9;
+    color: var(--investor-orange);
+    font-size: 23px;
+}
+
+.page-investor .investor-info-content {
+    position: relative;
+    z-index: 2;
+}
+
+.page-investor .investor-info-label {
+    display: block;
+    color: var(--investor-orange);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.4px;
+    margin-bottom: 10px;
+}
+
+.page-investor .investor-info-content h3 {
+    color: var(--investor-navy);
+    font-size: 19px;
+    font-weight: 750;
+    margin-bottom: 12px;
+}
+
+.page-investor .investor-info-content p {
+    color: var(--investor-muted);
+    font-size: 14px;
+    line-height: 1.85;
+    margin: 0;
+}
+
+.page-investor .investor-info-number {
+    position: absolute;
+    right: 20px;
+    bottom: 5px;
+    color: #f0f2f6;
+    font-size: 60px;
+    font-weight: 800;
+    line-height: 1;
+    pointer-events: none;
+}
+
+.page-investor .investor-information-disclaimer {
+    margin: 22px 0 0;
+    color: var(--investor-muted);
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+
+/* ==========================================
+   CTA
+========================================== */
+
+.page-investor .investor-cta-section {
+    padding: 65px 0;
+    background: var(--investor-light);
+}
+
+.page-investor .investor-cta {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 35px;
+    padding: 50px 55px;
+    border-radius: 23px;
+    background:
+        radial-gradient(
+            circle at 95% 5%,
+            rgba(255,127,75,.2),
+            transparent 25%
+        ),
+        linear-gradient(110deg,#071b49,#102d63 65%,#303b69);
+    box-shadow: 0 20px 45px rgba(7,27,73,.1);
+}
+
+.page-investor .investor-cta-content h2 {
+    color: #fff;
+    font-size: clamp(28px,3.5vw,40px);
+    line-height: 1.25;
+    font-weight: 800;
+    margin-bottom: 12px;
+}
+
+.page-investor .investor-cta-content h2 span {
+    color: #ff9268;
+}
+
+.page-investor .investor-cta-content p {
+    max-width: 600px;
+    color: rgba(255,255,255,.78);
+    font-size: 14px;
+    line-height: 1.8;
+    margin: 0;
+}
+
+.page-investor .investor-cta-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+    flex-shrink: 0;
+    padding: 16px 25px;
+    border-radius: 9px;
+    background: var(--investor-orange);
+    color: #fff;
+    font-weight: 700;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: .3s ease;
+}
+
+.page-investor .investor-cta-btn:hover {
+    background: #ed501c;
+    color: #fff;
+    transform: translateY(-3px);
+}
+
+
+/* ==========================================
+   REVEAL ANIMATION
+========================================== */
+
+.page-investor .reveal {
+    opacity: 0;
+    transform: translateY(25px);
+    transition:
+        opacity .7s ease,
+        transform .7s ease;
+}
+
+.page-investor .reveal.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+/* ==========================================
+   TABLET
+========================================== */
+
+@media (max-width: 991.98px) {
+
+    .page-investor .section-padding {
+        padding: 75px 0;
+    }
+
+    .page-investor .investor-hero {
+        padding: 80px 0 90px;
+    }
+
+    .page-investor .investor-intro-visual {
+        min-height: 380px;
+    }
+
+    .page-investor .investor-card {
+        min-height: 285px;
+    }
+
+}
+
+
+/* ==========================================
+   MOBILE
+========================================== */
+
+@media (max-width: 767.98px) {
+
+    .page-investor .section-padding {
+        padding: 58px 0;
+    }
+
+    .page-investor .investor-hero {
+        padding: 60px 0 70px;
+    }
+
+    .page-investor .investor-breadcrumb {
+        margin-bottom: 38px;
+        font-size: 12px;
+    }
+
+    .page-investor .investor-hero h1 {
+        font-size: clamp(42px,10vw,55px);
+        letter-spacing: -1.3px;
+    }
+
+    .page-investor .investor-hero-content > p {
+        font-size: 15px;
+        line-height: 1.8;
+    }
+
+    .page-investor .investor-intro-content h2 {
+        font-size: 34px;
+    }
+
+    .page-investor .investor-intro-content > p {
+        font-size: 14px;
+    }
+
+    .page-investor .investor-intro-visual {
+        min-height: 340px;
+        border-radius: 18px;
+    }
+
+    .page-investor .investor-visual-main {
+        padding: 25px;
+    }
+
+    .page-investor .investor-section-heading {
+        text-align: left;
+        margin-bottom: 32px;
+    }
+
+    .page-investor .investor-section-heading h2 {
+        font-size: 34px;
+    }
+
+    .page-investor .investor-section-heading > p {
+        font-size: 14px;
+    }
+
+    .page-investor .investor-card {
+        min-height: auto;
+        padding: 26px 23px;
+    }
+
+    .page-investor .investor-card-icon {
+        width: 55px;
+        height: 55px;
+        font-size: 21px;
+        margin-bottom: 23px;
+    }
+
+    .page-investor .investor-document-notice {
+        padding: 20px;
+        gap: 13px;
+    }
+
+    .page-investor .investor-info-card {
+        min-height: auto;
+        padding: 25px 20px;
+        gap: 15px;
+    }
+
+    .page-investor .investor-info-icon {
+        width: 49px;
+        height: 49px;
+        font-size: 19px;
+    }
+
+    .page-investor .investor-info-content h3 {
+        font-size: 17px;
+    }
+
+    .page-investor .investor-info-content p {
+        font-size: 13px;
+    }
+
+    .page-investor .investor-cta-section {
+        padding: 35px 0 45px;
+    }
+
+    .page-investor .investor-cta {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 33px 24px;
+        gap: 24px;
+        border-radius: 18px;
+    }
+
+    .page-investor .investor-cta-content h2 {
+        font-size: 30px;
+    }
+
+    .page-investor .investor-cta-btn {
+        width: 100%;
+    }
+
+}
+
+
+/* ==========================================
+   SMALL MOBILE
+========================================== */
+
+@media (max-width: 400px) {
+
+    .page-investor .investor-hero h1 {
+        font-size: 39px;
+    }
+
+    .page-investor .investor-intro-visual {
+        min-height: 300px;
+    }
+
+    .page-investor .investor-card {
+        padding: 23px 20px;
+    }
+
+    .page-investor .investor-cta {
+        padding: 28px 20px;
+    }
+
+}
+
+
+/* ==========================================
+   REDUCED MOTION
+========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .page-investor *,
+    .page-investor *::before,
+    .page-investor *::after {
+        animation-duration: .01ms !important;
+        transition-duration: .01ms !important;
+    }
+
+    .page-investor .reveal {
+        opacity: 1;
+        transform: none;
+    }
+
+}
