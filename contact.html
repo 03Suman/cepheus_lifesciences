@@ -91,13 +91,17 @@
                   />
                 </div>
                 <div class="field">
-                  <label for="phone">Phone number</label
-                  ><input
-                    id="phone"
-                    name="phone"
-                    type="tel"
-                    autocomplete="tel"
-                    placeholder="+91"
+                  <label for="phone">Phone number</label>
+                  <input
+                      id="phone"
+                      name="phone"
+                      type="tel"
+                      maxlength="10"
+                      minlength="10"
+                      pattern="[0-9]{10}"
+                      inputmode="numeric"
+                      autocomplete="tel"
+                      placeholder="+91"
                   />
                 </div>
                 <div class="field full">
@@ -113,11 +117,11 @@
                   <button class="btn btn-primary" type="submit">
                     Prepare email <i class="fa-solid fa-paper-plane"></i>
                   </button>
-                  <p class="form-feedback small mb-0" aria-live="polite">
+                  <!--<p class="form-feedback small mb-0" aria-live="polite">
                     Your default email application will open with a draft
                     addressed to director@cepheuslifesciences.com. Review and
                     send it from your email app.
-                  </p>
+                  </p>-->
                 </div>
               </div>
             </form>
