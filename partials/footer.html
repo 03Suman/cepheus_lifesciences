@@ -221,14 +221,22 @@
 
 
 <!-- MOBILE FIXED CONTACT BAR -->
-<div class="mobile-bottom" aria-label="Quick contact actions">
+<div class="mobile-bottom" id="mobileContactBar"
+     aria-label="Quick contact actions">
+
+    <button type="button"
+            class="mobile-bottom-close"
+            id="closeMobileContact"
+            aria-label="Close quick contact bar">
+        <i class="fa-solid fa-xmark"></i>
+    </button>
 
     <a href="mailto:director@cepheuslifesciences.com">
         <i class="fa-regular fa-envelope"></i>
         <span>Email</span>
     </a>
 
-    <a data-phone href="#">
+    <a data-phone href="tel:+919230374027">
         <i class="fa-solid fa-phone"></i>
         <span>Call</span>
     </a>

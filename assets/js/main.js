@@ -19,32 +19,72 @@
     document.dispatchEvent(new CustomEvent("cepheus:partials-ready"));
   }
 
-  function setupDrawer() {
+  
+function setupDrawer() {
+
     const drawer = document.querySelector(".drawer");
     const openBtn = document.querySelector(".menu-toggle");
     const closeBtn = document.querySelector(".drawer-close");
     const backdrop = document.querySelector("[data-drawer-backdrop]");
+
     if (!drawer || !openBtn) return;
+
     const close = (restoreFocus = false) => {
-      body.classList.remove("drawer-open");
-      drawer.setAttribute("aria-hidden","true");
-      openBtn.setAttribute("aria-expanded","false");
-      backdrop?.setAttribute("aria-hidden","true");
-      if (restoreFocus) openBtn.focus();
+
+        body.classList.remove("drawer-open");
+
+        drawer.setAttribute("aria-hidden", "true");
+        openBtn.setAttribute("aria-expanded", "false");
+
+        backdrop?.setAttribute("aria-hidden", "true");
+
+        if (restoreFocus) {
+            openBtn.focus();
+        }
+
     };
+
     const open = () => {
-      body.classList.add("drawer-open");
-      drawer.setAttribute("aria-hidden","false");
-      openBtn.setAttribute("aria-expanded","true");
-      backdrop?.setAttribute("aria-hidden","false");
-      closeBtn?.focus();
+
+        body.classList.add("drawer-open");
+
+        drawer.setAttribute("aria-hidden", "false");
+        openBtn.setAttribute("aria-expanded", "true");
+
+        backdrop?.setAttribute("aria-hidden", "false");
+
+        // Always start drawer from the top
+        drawer.scrollTop = 0;
+
+        closeBtn?.focus();
+
     };
-    openBtn.addEventListener("click",open);
-    closeBtn?.addEventListener("click",()=>close(true));
-    backdrop?.addEventListener("click",()=>close(true));
-    drawer.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>close()));
-    document.addEventListener("keydown",e=>{if(e.key==="Escape"&&body.classList.contains("drawer-open"))close(true);});
-  }
+
+    openBtn.addEventListener("click", open);
+
+    closeBtn?.addEventListener("click", () => close(true));
+
+    backdrop?.addEventListener("click", () => close(true));
+
+    drawer.querySelectorAll("a").forEach(link => {
+
+        link.addEventListener("click", () => close());
+
+    });
+
+    document.addEventListener("keydown", event => {
+
+        if (
+            event.key === "Escape" &&
+            body.classList.contains("drawer-open")
+        ) {
+            close(true);
+        }
+
+    });
+
+}
+
 
   function setupConfig() {
     const login = cfg.employeeLoginUrl || "https://cepheuslifesciences.com:2096/";
@@ -178,36 +218,191 @@ function setupWhatsApp() {
     });
   }
 
-  function setupScrollUtilities() {
-    const progress=document.createElement("div");
-    progress.className="reading-progress";
-    progress.setAttribute("aria-hidden","true");
-    document.body.prepend(progress);
-    const top=document.createElement("button");
-    top.className="back-to-top";
-    top.type="button";
-    top.setAttribute("aria-label","Back to top");
-    top.innerHTML='<i class="fa-solid fa-arrow-up" aria-hidden="true"></i>';
-    document.body.append(top);
-    top.addEventListener("click",()=>window.scrollTo({top:0,behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"}));
-    let ticking=false;
-    const update=()=>{
-      const max=document.documentElement.scrollHeight-window.innerHeight;
-      const percent=max>0?(window.scrollY/max)*100:0;
-      progress.style.width=`${percent}%`;
-      top.classList.toggle("is-visible",window.scrollY>500);
-      ticking=false;
-    };
-    window.addEventListener("scroll",()=>{if(!ticking){requestAnimationFrame(update);ticking=true;}},{passive:true});
-    update();
-  }
+   
+/* =========================================
+   READING PROGRESS + BACK TO TOP
+========================================= */
 
-  async function init() {
+function setupScrollUtilities() {
+
+    // Prevent duplicate elements
+    let progress = document.querySelector(".reading-progress");
+
+    if (!progress) {
+
+        progress = document.createElement("div");
+        progress.className = "reading-progress";
+        progress.setAttribute("aria-hidden", "true");
+
+        document.body.prepend(progress);
+
+    }
+
+    let top = document.querySelector(".back-to-top");
+
+    if (!top) {
+
+        top = document.createElement("button");
+
+        top.className = "back-to-top";
+        top.type = "button";
+
+        top.setAttribute("aria-label", "Back to top");
+
+        top.innerHTML =
+            '<i class="fa-solid fa-arrow-up" aria-hidden="true"></i>';
+
+        document.body.append(top);
+
+    }
+
+    const reducedMotion = window.matchMedia(
+        "(prefers-reduced-motion: reduce)"
+    ).matches;
+
+    top.addEventListener("click", () => {
+
+        window.scrollTo({
+            top: 0,
+            behavior: reducedMotion ? "auto" : "smooth"
+        });
+
+    });
+
+    let ticking = false;
+
+    function update() {
+
+        const documentHeight = Math.max(
+            document.body.scrollHeight,
+            document.documentElement.scrollHeight
+        );
+
+        const scrollableHeight = documentHeight - window.innerHeight;
+
+        const currentScroll = window.scrollY;
+
+        const percent = scrollableHeight > 0
+            ? Math.min(100, Math.max(0, (currentScroll / scrollableHeight) * 100))
+            : 0;
+
+        progress.style.width = percent + "%";
+
+        top.classList.toggle("is-visible", currentScroll > 500);
+
+        ticking = false;
+
+    }
+
+    function requestUpdate() {
+
+        if (!ticking) {
+
+            requestAnimationFrame(update);
+
+            ticking = true;
+
+        }
+
+    }
+
+    window.addEventListener("scroll", requestUpdate, {
+        passive: true
+    });
+
+    window.addEventListener("resize", requestUpdate, {
+        passive: true
+    });
+
+    // Recalculate after images and dynamically loaded content
+    window.addEventListener("load", requestUpdate);
+
+    document.addEventListener("load", requestUpdate, true);
+
+    if ("ResizeObserver" in window) {
+
+        const resizeObserver = new ResizeObserver(requestUpdate);
+
+        resizeObserver.observe(document.body);
+
+    }
+
+    update();
+
+}
+
+
+
+/* =========================================
+   MOBILE CONTACT BAR - DISMISS BEHAVIOUR
+========================================= */
+
+function setupMobileContactBar() {
+
+    const contactBar = document.getElementById("mobileContactBar");
+    const closeBtn = document.getElementById("closeMobileContact");
+
+    if (!contactBar || !closeBtn) return;
+
+    const STORAGE_KEY = "cepheus_mobile_contact_dismissed";
+
+    // Detect an actual browser refresh
+    const navigation = performance.getEntriesByType("navigation")[0];
+
+    if (navigation && navigation.type === "reload") {
+        sessionStorage.removeItem(STORAGE_KEY);
+    }
+
+    // Keep the bar hidden after navigating to another page
+    if (sessionStorage.getItem(STORAGE_KEY) === "true") {
+        contactBar.classList.add("is-dismissed");
+        return;
+    }
+
+    closeBtn.addEventListener("click", function () {
+
+        contactBar.classList.add("is-dismissed");
+
+        sessionStorage.setItem(STORAGE_KEY, "true");
+
+    });
+
+}
+
+   async function init() {
+
     await loadPartials();
-    setupDrawer(); setupConfig(); setupWhatsApp(); setupContactForms();
-    setupReveal(); setupNavigation(); setupScrollUtilities();
-    document.dispatchEvent(new CustomEvent("cepheus:ready"));
-  }
-  if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",init,{once:true});
-  else init();
+
+    setupDrawer();
+    setupConfig();
+    setupWhatsApp();
+    setupContactForms();
+
+    setupReveal();
+    setupNavigation();
+
+    setupMobileContactBar();
+    setupScrollUtilities();
+
+    document.dispatchEvent(
+        new CustomEvent("cepheus:ready")
+    );
+
+}
+
+if (document.readyState === "loading") {
+
+    document.addEventListener(
+        "DOMContentLoaded",
+        init,
+        { once: true }
+    );
+
+} else {
+
+    init();
+
+}
+
+
 })();
