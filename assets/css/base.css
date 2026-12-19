@@ -1914,13 +1914,134 @@ p{color:var(--muted)}
     background: #f45b2a;
 }
 
-@media (max-width: 767px) {
+/* @media (max-width: 767px) {
 
     .back-to-top {
         right: 15px;
         bottom: 95px;
         width: 42px;
         height: 42px;
+    }
+
+} */
+
+
+/* Hide Back to Top button on mobile */
+@media (max-width: 767px) {
+    .back-to-top {
+        display: none !important;
+    }
+}
+
+/* Show Back to Top on desktop */
+@media (min-width: 768px) {
+    .back-to-top {
+        display: flex;
+    }
+}
+
+
+/* =========================================
+   MOBILE DRAWER - FULL WIDTH LOGO HEADER
+========================================= */
+
+@media (max-width: 991px) {
+
+    .drawer .drawer-head {
+        position: sticky !important;
+        top: 0;
+        z-index: 20;
+
+        display: flex !important;
+        align-items: center !important;
+        justify-content: space-between !important;
+
+        width: 100% !important;
+        min-height: 88px !important;
+
+        padding: 8px 10px !important;
+        gap: 8px !important;
+
+        background: #fff !important;
+        border-bottom: 1px solid #edf0f5;
+    }
+
+    /* Logo takes all available sidebar width */
+    .drawer .drawer-head > a,
+    .drawer .drawer-head .drawer-brand {
+        display: flex !important;
+        align-items: center !important;
+        justify-content: flex-start !important;
+
+        flex: 1 1 auto !important;
+        width: auto !important;
+        min-width: 0 !important;
+        max-width: none !important;
+
+        padding: 0 !important;
+        margin: 0 !important;
+
+        background: transparent !important;
+        border: 0 !important;
+    }
+
+    .drawer .drawer-head > a img,
+    .drawer .drawer-head .drawer-brand img {
+        display: block !important;
+
+        width: 100% !important;
+        max-width: none !important;
+
+        height: 70px !important;
+        max-height: 70px !important;
+
+        object-fit: contain !important;
+        object-position: left center !important;
+
+        margin: 0 !important;
+        padding: 0 !important;
+        border: 0 !important;
+        border-radius: 0 !important;
+    }
+
+    /* Close button */
+    .drawer .drawer-head .drawer-close {
+        position: relative !important;
+        flex: 0 0 42px !important;
+
+        display: flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+
+        width: 42px !important;
+        height: 42px !important;
+        min-width: 42px !important;
+
+        padding: 0 !important;
+        margin: 0 !important;
+
+        border: 1px solid #e6ebf3 !important;
+        border-radius: 12px !important;
+
+        background: #fff !important;
+        color: #071b49 !important;
+
+        font-size: 19px !important;
+    }
+
+}
+
+@media (max-width: 380px) {
+
+    .drawer .drawer-head {
+        padding: 6px 8px !important;
+        min-height: 78px !important;
+    }
+
+    .drawer .drawer-head > a img,
+    .drawer .drawer-head .drawer-brand img {
+        height: 62px !important;
+        max-height: 62px !important;
     }
 
 }
