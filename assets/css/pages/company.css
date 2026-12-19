@@ -1031,3 +1031,98 @@
         font-size: 15px;
     }
 }
+
+
+
+
+/* =========================================
+   MOBILE LEADERSHIP - VERTICAL LAYOUT
+========================================= */
+
+@media (max-width: 767px) {
+
+    .company-leadership .leader-card {
+        display: flex !important;
+        flex-direction: column !important;
+        width: 100%;
+        overflow: hidden;
+        border-radius: 17px;
+    }
+
+    /* Image on top */
+    .company-leadership .leader-photo {
+        position: relative;
+        width: 100% !important;
+        height: 280px !important;
+        min-height: 280px !important;
+        overflow: hidden;
+    }
+
+    .company-leadership .leader-photo img {
+        display: block;
+        width: 100% !important;
+        height: 100% !important;
+        min-height: 0 !important;
+        object-fit: cover;
+        object-position: center 20%;
+    }
+
+    /* Role badge */
+    .company-leadership .leader-role {
+        left: 14px;
+        bottom: 14px;
+        right: auto;
+        padding: 8px 12px;
+        font-size: 9px;
+    }
+
+    /* Quote and details below image */
+    .company-leadership .leader-content {
+        width: 100%;
+        padding: 23px 20px !important;
+    }
+
+    .company-leadership .leader-content h3 {
+        font-size: 23px;
+    }
+
+    .company-leadership .leader-designation {
+        font-size: 13px;
+    }
+
+    .company-leadership .leader-quote {
+        margin-top: 17px;
+        padding-left: 14px;
+    }
+
+    .company-leadership .leader-quote p {
+        font-size: 13px;
+        line-height: 1.8;
+    }
+
+    .company-leadership .leader-signature {
+        margin-top: 20px;
+        padding-top: 15px;
+    }
+
+}
+
+/* Smaller mobile */
+@media (max-width: 380px) {
+
+    .company-leadership .leader-photo {
+        height: 250px !important;
+        min-height: 250px !important;
+    }
+
+    .company-leadership .leader-content {
+        padding: 20px 16px !important;
+    }
+
+    .company-leadership .leader-content h3 {
+        font-size: 21px;
+    }
+
+}
+
+
