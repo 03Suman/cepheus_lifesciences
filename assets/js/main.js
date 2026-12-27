@@ -87,7 +87,7 @@ function setupDrawer() {
 
 
   function setupConfig() {
-    const login = cfg.employeeLoginUrl || "https://cepheuslifesciences.com:2096/";
+    const login = cfg.employeeLoginUrl || "https://sh056.webhostingservices.com:2096/";
     document.querySelectorAll("[data-employee-login]").forEach(a=>a.href=login);
     const email = cfg.contactEmail || "director@cepheuslifesciences.com";
     document.querySelectorAll("[data-contact-email]").forEach(a=>{a.href=`mailto:${email}`;a.textContent=email;});

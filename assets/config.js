@@ -1,7 +1,7 @@
 /* Public contact settings. Confirm these with the company before launch. */
 window.CEPHEUS_CONFIG = Object.freeze({
   whatsappNumber: "9230374027",
-  employeeLoginUrl: "https://cepheuslifesciences.com:2096/",
+  employeeLoginUrl: "https://sh056.webhostingservices.com:2096/",
   contactEmail: "director@cepheuslifesciences.com",
   phoneDisplay: "+91 92 3037 4027",
   phoneDial: "+919230374027",
